@@ -10,7 +10,7 @@ app.use(express.json());
 
 // Fixed: Removed Hebrew characters from code strings to prevent encoding errors on Linux environments
 let messages = [
-    { id: 1, user: 'System', text: 'Welcome to your OpenShift Chat!' }
+    { id: 1, user: 'System', text: 'Welcome to your OpenShift Chat! ISRAEL THE KING' }
 ];
 
 app.get('/api/messages', (req, res) => {
